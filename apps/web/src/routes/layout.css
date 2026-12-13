@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-bg-app: light-dark(#ffffff, #09090b);
+	--color-bg-panel: light-dark(#f4f4f5, #111114);
+	--color-bg-elevated: light-dark(#e4e4e7, #18181b);
+	--color-border-subtle: light-dark(#d4d4d8, #27272a);
+	--color-text-primary: light-dark(#09090b, #f4f4f5);
+	--color-text-muted: light-dark(#52525b, #a1a1aa);
+	--color-accent: light-dark(#18181b, #e4e4e7);
+}
+
+@layer base {
+	:root {
+		color-scheme: light dark;
+	}
+	:root[data-theme='light'] {
+		color-scheme: light;
+	}
+	:root[data-theme='dark'] {
+		color-scheme: dark;
+	}
+}

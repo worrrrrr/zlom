@@ -1,0 +1,124 @@
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/14/2026  1:08 AM                lib
+d----          12/14/2026 12:58 AM                routes
+-a---          12/14/2026 12:56 AM            274 app.d.ts
+-a---          12/13/2026 12:37 AM            331 app.html
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\lib
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/14/2026 12:56 AM                assets
+d----          12/14/2026  1:02 AM                components
+d----          12/14/2026  1:08 AM                remote
+d----          12/14/2026  1:07 AM                server
+-a---          12/14/2026 12:56 AM             75 index.ts
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\lib\assets
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/13/2026 12:37 AM           1569 favicon.svg
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\lib\components
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/14/2026  1:03 AM                layout
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\lib\components\layout
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/14/2026  1:03 AM              0 Rails.svelte
+-a---          12/14/2026  1:02 AM              0 SidebarLeft.svelte
+-a---          12/14/2026  1:02 AM              0 SidebarRight.svelte
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\lib\remote
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/14/2026  1:08 AM              0 agent.remote.ts
+-a---          12/14/2026  1:08 AM              0 chat.remote.ts
+-a---          12/14/2026  1:08 AM              0 project.remote.ts
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\lib\server
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/14/2026  1:07 AM              0 database.ts
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/14/2026  1:00 AM                agent
+d----          12/14/2026 12:58 AM                api
+d----          12/14/2026  1:00 AM                chat
+d----          12/14/2026  1:00 AM                project
+d----          12/14/2026  1:08 AM                settings
+-a---          12/14/2026 12:56 AM            279 +layout.svelte
+-a---          12/14/2026 12:56 AM            131 +page.svelte
+-a---          12/14/2026 12:56 AM             23 layout.css
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\agent
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/14/2026  1:00 AM                [id]
+-a---          12/14/2026  1:00 AM              0 +page.svelte
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\agent\[id]
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/14/2026  1:00 AM              0 +page.svelte
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\api
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/14/2026 12:59 AM                chat
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\api\chat
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/14/2026 12:59 AM              0 +server.ts
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\chat
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/14/2026  1:00 AM                [id]
+-a---          12/14/2026  1:00 AM              0 +page.svelte
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\chat\[id]
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/14/2026  1:00 AM              0 +page.svelte
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\project
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d----          12/14/2026  1:00 AM                [id]
+-a---          12/14/2026  1:00 AM              0 +page.svelte
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\project\[id]
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/14/2026  1:00 AM              0 +page.svelte
+
+    Directory: C:\Users\worrr\Documents\zlom\apps\web\src\routes\settings
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          12/14/2026  1:08 AM              0 +page.svelte
+
