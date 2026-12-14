@@ -46,14 +46,11 @@ export const POST: RequestHandler = async ({ request }) => {
 	}
 
 	if (agentId) {
-		const agent = db
-			.query<AgentRow, [string]>('SELECT * FROM agents WHERE id = ?1')
-			.get(agentId);
+		const agent = db.query<AgentRow, [string]>('SELECT * FROM agents WHERE id = ?1').get(agentId);
 		if (agent) {
 			systemPrompt =
-				[projectId ? systemPrompt : null, agent.system_prompt]
-					.filter(Boolean)
-					.join('\n\n') || DEFAULT_SYSTEM_PROMPT;
+				[projectId ? systemPrompt : null, agent.system_prompt].filter(Boolean).join('\n\n') ||
+				DEFAULT_SYSTEM_PROMPT;
 			modelName = agent.model || modelName;
 			temperature = agent.temperature ?? temperature;
 			topP = agent.top_p ?? topP;
@@ -74,6 +71,7 @@ export const POST: RequestHandler = async ({ request }) => {
 			 ON CONFLICT(id) DO UPDATE SET updated_at = excluded.updated_at`,
 			[chatId, userText.slice(0, 60) || 'New Chat', projectId ?? null, agentId ?? null, ts, ts]
 		);
+		db.run("UPDATE chats SET status = 'working' WHERE id = ?1", [chatId]);
 
 		db.run(
 			`INSERT INTO messages (id, chat_id, role, content, parts_json, metadata_json, created_at)
@@ -102,6 +100,10 @@ export const POST: RequestHandler = async ({ request }) => {
 		stream: toUIMessageStream({
 			stream: result.stream,
 			originalMessages: messages,
+			onError: (cause) => {
+				db.run("UPDATE chats SET status = 'idle' WHERE id = ?1", [chatId]);
+				return cause instanceof Error ? cause.message : 'Stream failed';
+			},
 			onEnd: ({ responseMessage }) => {
 				if (!responseMessage.parts.length) return;
 
@@ -123,7 +125,7 @@ export const POST: RequestHandler = async ({ request }) => {
 						ts
 					]
 				);
-				db.run('UPDATE chats SET updated_at = ?1 WHERE id = ?2', [ts, chatId]);
+				db.run('UPDATE chats SET updated_at = ?1, status = ?2 WHERE id = ?3', [ts, 'idle', chatId]);
 			}
 		})
 	});

@@ -3,21 +3,69 @@
 @theme {
 	--color-bg-app: light-dark(#ffffff, #09090b);
 	--color-bg-panel: light-dark(#f4f4f5, #111114);
-	--color-bg-elevated: light-dark(#e4e4e7, #18181b);
-	--color-border-subtle: light-dark(#d4d4d8, #27272a);
+	--color-bg-elevated: light-dark(#e8e8eb, #18181b);
+	--color-bg-overlay: light-dark(rgb(9 9 11 / 0.35), rgb(0 0 0 / 0.6));
+	--color-border-subtle: light-dark(#dcdce0, #27272a);
 	--color-text-primary: light-dark(#09090b, #f4f4f5);
 	--color-text-muted: light-dark(#52525b, #a1a1aa);
 	--color-accent: light-dark(#18181b, #e4e4e7);
+	--color-accent-contrast: light-dark(#fafafa, #09090b);
+	--color-status-working: light-dark(#2563eb, #60a5fa);
+	--color-status-input: light-dark(#b45309, #fbbf24);
+	--color-status-idle: light-dark(#71717a, #a1a1aa);
+	--color-status-done: light-dark(#15803d, #4ade80);
+	--color-diff-add: light-dark(#15803d, #4ade80);
+	--color-diff-remove: light-dark(#b91c1c, #f87171);
+
+	--font-sans:
+		ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', sans-serif;
+	--font-mono:
+		ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
 }
 
 @layer base {
 	:root {
 		color-scheme: light dark;
 	}
+
 	:root[data-theme='light'] {
 		color-scheme: light;
 	}
+
 	:root[data-theme='dark'] {
 		color-scheme: dark;
+	}
+
+	:root[data-accent='violet'] {
+		--color-accent: light-dark(#6d28d9, #a78bfa);
+		--color-accent-contrast: light-dark(#ffffff, #0d0817);
+	}
+
+	:root[data-accent='emerald'] {
+		--color-accent: light-dark(#047857, #34d399);
+		--color-accent-contrast: light-dark(#ffffff, #04150f);
+	}
+
+	html,
+	body {
+		height: 100%;
+	}
+
+	body {
+		margin: 0;
+		background-color: var(--color-bg-app);
+		color: var(--color-text-primary);
+		font-family: var(--font-sans);
+		-webkit-font-smoothing: antialiased;
+	}
+
+	::selection {
+		background-color: var(--color-accent);
+		color: var(--color-accent-contrast);
+	}
+
+	* {
+		scrollbar-width: thin;
+		scrollbar-color: var(--color-border-subtle) transparent;
 	}
 }
